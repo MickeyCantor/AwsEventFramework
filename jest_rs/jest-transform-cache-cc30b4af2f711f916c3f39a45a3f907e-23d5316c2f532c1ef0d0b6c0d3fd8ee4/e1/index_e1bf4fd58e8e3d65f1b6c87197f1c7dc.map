@@ -1,0 +1,1 @@
+{"file":"/home/brad/code/AwsEventFramework/src/index.ts","mappings":";;;AAAA,MAAa,KAAK;IACT,QAAQ;QACb,OAAO,eAAe,CAAC;IACzB,CAAC;CACF;AAJD,sBAIC","names":[],"sources":["/home/brad/code/AwsEventFramework/src/index.ts"],"sourcesContent":["export class Hello {\n  public sayHello() {\n    return 'hello, world!';\n  }\n}"],"version":3}

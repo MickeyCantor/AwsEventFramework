@@ -1,0 +1,8 @@
+01eb3a0fbcedac39d3dc2c208ad6d8b3
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const src_1 = require("../src");
+test('hello', () => {
+    expect(new src_1.Hello().sayHello()).toBe('hello, world!');
+});
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJmaWxlIjoiL2hvbWUvYnJhZC9jb2RlL0F3c0V2ZW50RnJhbWV3b3JrL3Rlc3QvaGVsbG8udGVzdC50cyIsIm1hcHBpbmdzIjoiOztBQUFBLGdDQUErQjtBQUUvQixJQUFJLENBQUMsT0FBTyxFQUFFLEdBQUcsRUFBRTtJQUNqQixNQUFNLENBQUMsSUFBSSxXQUFLLEVBQUUsQ0FBQyxRQUFRLEVBQUUsQ0FBQyxDQUFDLElBQUksQ0FBQyxlQUFlLENBQUMsQ0FBQztBQUN2RCxDQUFDLENBQUMsQ0FBQyIsIm5hbWVzIjpbXSwic291cmNlcyI6WyIvaG9tZS9icmFkL2NvZGUvQXdzRXZlbnRGcmFtZXdvcmsvdGVzdC9oZWxsby50ZXN0LnRzIl0sInNvdXJjZXNDb250ZW50IjpbImltcG9ydCB7IEhlbGxvIH0gZnJvbSAnLi4vc3JjJztcblxudGVzdCgnaGVsbG8nLCAoKSA9PiB7XG4gIGV4cGVjdChuZXcgSGVsbG8oKS5zYXlIZWxsbygpKS50b0JlKCdoZWxsbywgd29ybGQhJyk7XG59KTsiXSwidmVyc2lvbiI6M30=
